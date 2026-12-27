@@ -24,7 +24,7 @@ Terraform atom that provisions an AWS Load Balancer **target group** (`aws_lb_ta
 
 ```hcl
 module "target_group" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-lb-target-group-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-lb-target-group-aws.git?ref=v1.2.0"
 
   namespace = "eg"
   stage     = "test"
